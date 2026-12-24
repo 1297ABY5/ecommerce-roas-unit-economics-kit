@@ -99,6 +99,6 @@ Contributions from anywhere in the world are welcome: better wording, translatio
 
 <sub>
 
-**Want the full Excel/PDF toolkit?** These starters cover the essentials. From [Rustic Ridge](https://rusticridge.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=ecommerce-roas-unit-economics-kit): the paid [E-Commerce Unit Economics, ROAS & Margin Control Kit](https://rusticridge.gumroad.com/l/ecommerce-margin-roas-kit/LAUNCH25?utm_source=github&utm_medium=readme&utm_campaign=ecommerce-roas-unit-economics-kit), also available on [Payhip](https://payhip.com/b/gNwk2?utm_source=github&utm_medium=readme&utm_campaign=ecommerce-roas-unit-economics-kit). Use code `LAUNCH25` for 25% off.
+**Want the full Excel/PDF toolkit?** These starters cover the essentials. From [Rustic Ridge](https://rusticridge.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=ecommerce-roas-unit-economics-kit): the paid [E-Commerce Unit Economics, ROAS & Margin Control Kit](https://rusticridge.gumroad.com/l/ecommerce-margin-roas-kit/LAUNCH25?utm_source=github&utm_medium=readme&utm_campaign=ecommerce-roas-unit-economics-kit), also available on [Payhip](https://payhip.com/b/gNwk2?utm_source=github&utm_medium=readme&utm_campaign=ecommerce-roas-unit-economics-kit). Use code `LAUNCH25` for 25% off. Want all 10 toolkits? Get the [$149 All-Access Bundle](https://rusticridge.gumroad.com/l/all-access-bundle?utm_source=github&utm_medium=readme&utm_campaign=ecommerce-roas-unit-economics-kit).
 
 </sub>
